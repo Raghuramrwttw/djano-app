@@ -1,0 +1,4 @@
+pip install Django
+pip install django-widget-tweaks
+pip install sqlparse
+pip install xhtml2pdf
